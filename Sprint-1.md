@@ -32,6 +32,18 @@
 
 ## Fechamento da _Sprint_
 
+### Equipe 01
+
+| Tarefas | Status |
+|:-------:|:--:|
+| **Issue** |  |
+| **Pull Request** |  |
+| **O que foi feito** |  |
+| ** Problemas** |  |
+| ** Solução** |  |
+
+### Equipe 02
+
 | Tarefas | Status |
 |:-------:|:--:|
 |  |  |
