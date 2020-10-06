@@ -39,13 +39,18 @@
 | **Issue** |  |
 | **Pull Request** |  |
 | **O que foi feito** |  |
-| ** Problemas** |  |
-| ** Solução** |  |
+| **Problemas** |  |
+| **Solução** |  |
 
 ### Equipe 02
 
 | Tarefas | Status |
 |:-------:|:--:|
-|  |  |
+| **Issue** |  |
+| **Pull Request** |  |
+| **O que foi feito** |  |
+| **Problemas** |  |
+| **Solução** |  |
+
 
 ## Justificativas Dívidas
