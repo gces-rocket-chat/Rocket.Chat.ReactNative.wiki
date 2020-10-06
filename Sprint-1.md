@@ -36,7 +36,6 @@
 
 | Tarefas | Status |
 |:-------:|:--:|
-| **Issue** |  |
 | **Pull Request** |  |
 | **O que foi feito** |  |
 | **Problemas** |  |
@@ -46,7 +45,6 @@
 
 | Tarefas | Status |
 |:-------:|:--:|
-| **Issue** |  |
 | **Pull Request** |  |
 | **O que foi feito** |  |
 | **Problemas** |  |
