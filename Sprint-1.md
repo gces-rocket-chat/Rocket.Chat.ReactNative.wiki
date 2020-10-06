@@ -34,20 +34,19 @@
 
 ### Equipe 01
 
-| Tarefas | Status |
+| Tarefas | Descrição |
 |:-------:|:--:|
+| **Issue** |  |
 | **Pull Request** |  |
-| **O que foi feito** |  |
-| **Problemas** |  |
 | **Solução** |  |
+
 
 ### Equipe 02
 
-| Tarefas | Status |
+| Tarefas | Descrição |
 |:-------:|:--:|
+| **Issue** |  |
 | **Pull Request** |  |
-| **O que foi feito** |  |
-| **Problemas** |  |
 | **Solução** |  |
 
 
