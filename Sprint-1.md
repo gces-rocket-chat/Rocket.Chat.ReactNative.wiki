@@ -45,9 +45,9 @@
 
 | Tarefas | Descrição |
 |:-------:|:--:|
-| **Issue** |  |
-| **Pull Request** |  |
-| **Solução** |  |
+| **Issue** | [App does not prompt user to enter password for password protected channels](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2258) |
+| **Pull Request** | [App does not prompt user to enter password for password protected channels](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2514) |
+| **Solução** | Criação de uma entrada para inserção de senha quando o canal está protegido por senha e criação de um status em RoomView para armazenar o atributo joinCode descrito na documentação (https://docs.rocket.chat/api/rest-api/methods/channels/join ) para enviar na postagem quando o canal estiver protegido por senha. |
 
 
 ## Justificativas Dívidas
