@@ -28,5 +28,3 @@
 
 -------
 
-
-# Resultado Sprint 2
