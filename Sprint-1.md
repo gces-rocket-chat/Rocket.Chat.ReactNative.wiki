@@ -33,7 +33,7 @@
 ### Equipe 01
 
 | Tarefas | Descrição |
-|:-------:|:--:|
+|:-------:|--|
 | **Issue** | [Inline image data is displayed in web client, but not in mobile client](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2025) |
 | **PR** | [[FIX] Display inline image](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2527) |
 | **Solução** | Fixemos uma regex que desse match no primeiro link de imagem que encontrasse na mensagem e a renderizamos utilizando o component de attachment |
