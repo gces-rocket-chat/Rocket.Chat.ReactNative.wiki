@@ -39,7 +39,7 @@
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) |
-| **PR** | [[FIX] Display inline image](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) |
+| **PR** | [[WIP] - Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) |
 | **Solução** | - |
 | **Status** | WIP |
 
