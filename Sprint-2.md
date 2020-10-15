@@ -32,3 +32,23 @@
 
 -------
 
+# Resultado Sprint 2
+
+### Equipe 01
+
+| Tarefas | Descrição |
+|:-------:|--|
+| **Issue** | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) |
+| **PR** | [[FIX] Display inline image](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) |
+| **Solução** | - |
+| **Status** | WIP |
+
+### Equipe 02
+
+| Tarefas | Descrição |
+|:-------:|--|
+| **Issue** | [App does not prompt user to enter password for password protected channels #2258](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2258) |
+| **PR** | [App does not prompt user to enter password for password protected channels #2514](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2514) |
+| **Solução** | - |
+| **Status** | WIP |
+
