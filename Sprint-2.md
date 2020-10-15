@@ -50,6 +50,13 @@
 | **Solução** | - |
 | **Status** | WIP |
 
+| Tarefas | Descrição |
+|:-------:|--|
+| **Issue** | [FIX] Failing iOS build on fork PR - Não tem issue formal |
+| **PR** | [[FIX] Failing iOS build on fork PR](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2558) |
+| **Solução** | - |
+| **Status** | Merged |
+
 ### Equipe 03
 
 | Tarefas | Descrição |
