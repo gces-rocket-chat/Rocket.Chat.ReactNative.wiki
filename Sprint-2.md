@@ -28,6 +28,8 @@
 
 # Resultado Sprint 2
 
+Os PRs da sprint passada e os desses não foram aceitos ainda pois estão aguardando a pipeline para a nova versão do app: v4.12.0
+
 ### Equipe 01
 
 | Tarefas | Descrição |
