@@ -4,8 +4,6 @@
 
 **Data de Término**: 15/10/2020
 
-**Duração**: 14 dias
-
 ## Equipes:
 **Equipe 01:**
 - Fernando Aguilar
@@ -47,8 +45,17 @@
 
 | Tarefas | Descrição |
 |:-------:|--|
-| **Issue** | [App does not prompt user to enter password for password protected channels #2258](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2258) |
-| **PR** | [App does not prompt user to enter password for password protected channels #2514](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2514) |
+| **Issue** | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) |
+| **PR** | [[WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) |
 | **Solução** | - |
 | **Status** | WIP |
+
+### Equipe 03
+
+| Tarefas | Descrição |
+|:-------:|--|
+| **Issue** | [insert delete-own-message permission](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1276) |
+| **PR** | [Added check for delete-own-message](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) |
+| **Solução** | - |
+| **Status** | Open |
 
