@@ -1,9 +1,5 @@
 # Planejamento Sprint 2
 
-**Data de Início**: 01/10/2020
-
-**Data de Término**: 15/10/2020
-
 ## Equipes:
 **Equipe 01:**
 - Fernando Aguilar
