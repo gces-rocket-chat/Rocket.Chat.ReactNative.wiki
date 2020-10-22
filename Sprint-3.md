@@ -5,6 +5,7 @@
 - Fernando Aguilar
 - Vitor Leal
 - Rodrigo Dadamos
+- Rogério Júnior
 
 **Equipe 02:**
 - Daniel Maike
