@@ -5,11 +5,11 @@
 - Fernando Aguilar
 - Vitor Leal
 - Rodrigo Dadamos
-- Rogério Júnior
 
 **Equipe 02:**
 - Daniel Maike
 - Youssef Muhamad
+- Rogério Júnior
 
 **Equipe 03:**
 - Eduardo Limas
