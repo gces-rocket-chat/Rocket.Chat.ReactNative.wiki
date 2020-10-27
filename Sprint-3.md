@@ -22,6 +22,6 @@
 |--|--|--|
 | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) | good first issue | Equipe 01|
 | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) | good first issue | Equipe 02|
-| https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1592 | good first issue/improvement | Equipe 03|
+| [[mprovement]Respect password settings from admin](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1592) | good first issue | Equipe 03|
 
 -------
