@@ -1,4 +1,4 @@
-# Planejamento Sprint 2
+# Planejamento Sprint 3
 
 ## Equipes:
 **Equipe 01:**
