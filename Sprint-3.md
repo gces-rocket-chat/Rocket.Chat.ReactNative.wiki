@@ -55,7 +55,7 @@ No final desta sprint alguns PR passados foram revisados e necessitam de refator
 
 | Tarefas | Descrição |
 |:-------:|--|
-| **Issue** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1276) |
-| **PR** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) |
+| **Issue** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) |
+| **PR** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) |
 | **Solução** | - |
 | **Status** | Precisa de refatorações devido a review |
