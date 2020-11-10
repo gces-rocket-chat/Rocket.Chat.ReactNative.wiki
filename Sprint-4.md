@@ -26,5 +26,5 @@
 | | Equipe 02|
 | Refatorar [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) | Equipe 03|
 | Refatorar [[IMPROVEMENT] Respect delete-own-message permission ](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) | Equipe 03|
-| | Equipe 04|
+| Criar testes para [[FIX] App does not prompt user to enter password for password protected channels](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2514) | Equipe 04|
 -------
