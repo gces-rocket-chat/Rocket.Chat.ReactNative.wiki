@@ -62,17 +62,17 @@ Equipe 02
 Equipe 03
 | Tarefas | Descrição |
 |:-------:|--|
-| **Issue** | [](https://github.com/RocketChat/Rocket.Chat/issues/10364) |
-| **PR** | [](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) |
+| **Issue** | [Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) |
+| **PR** | [Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) |
 | **Solução** | - |
-| **Status** |  |
+| **Status** | Review |
 
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [insert delete-own-message permission](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1276) |
-| **PR** | [Respect delete-own-message permission](https://github.com/RocketChat/Rocket.Chat/pull/19516) |
+| **PR** | [Respect delete-own-message permission](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) |
 | **Solução** | - |
-| **Status** |  |
+| **Status** | Review |
 
 Equipe 04
 | Tarefas | Descrição |
