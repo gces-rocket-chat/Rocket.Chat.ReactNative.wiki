@@ -32,6 +32,8 @@
 
 # Resultados da Sprint 04
 
+O [PR do Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) não foi mais atualizado devido ao não entendimento completo para recuperar as ultimas salas do usuário(requisito necessário para finalizar a issue), e a priorização de outras issues do server.
+
 Equipe 01
 
 | Tarefas | Descrição |
@@ -56,3 +58,11 @@ Equipe 02
 | **PR** | [[FIX] Add fallback message when show notification content is disabled](https://github.com/RocketChat/Rocket.Chat/pull/19516) |
 | **Solução** | - |
 | **Status** | Review |
+
+Equipe 03
+| Tarefas | Descrição |
+|:-------:|--|
+| **Issue** | [](https://github.com/RocketChat/Rocket.Chat/issues/10364) |
+| **PR** | [](https://github.com/RocketChat/Rocket.Chat/pull/19516) |
+| **Solução** | - |
+| **Status** |  |
