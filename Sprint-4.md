@@ -23,11 +23,10 @@
 |Issue|Equipe|
 |--|--|
 | Refatorar [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) | Equipe 01|
-| | Equipe 02|
-| Refatorar [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) | Equipe 03|
-| Refatorar [[IMPROVEMENT] Respect delete-own-message permission ](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) | Equipe 03|
 | [Wrong styling on E2E banner](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2629) | Equipe 02 |
 | [Add "New message" text to notifications when "Show Message" is set to false](https://github.com/RocketChat/Rocket.Chat/issues/10364) | Equipe 02 |
+| Refatorar [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) | Equipe 03|
+| Refatorar [[IMPROVEMENT] Respect delete-own-message permission ](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551) | Equipe 03|
 | Criar testes para [[FIX] App does not prompt user to enter password for password protected channels](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2514) | Equipe 04|
 -------
 
