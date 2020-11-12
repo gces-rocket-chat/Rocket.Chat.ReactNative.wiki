@@ -36,14 +36,8 @@ Equipe 01
 
 | Tarefas | Descrição |
 |:-------:|--|
-| **Issue** | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) |
-| **PR** | [[WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) |
-| **Solução** | - |
-| **Status** | WIP |
-| Tarefas | Descrição |
-|:-------:|--|
-| Issue | https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704 |
-| PR | https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564 |
+| Issue | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) |
+| PR | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) |
 | Solução | Refatorar componente de imagens, attachments e reply |
 | Status | Review |
 
