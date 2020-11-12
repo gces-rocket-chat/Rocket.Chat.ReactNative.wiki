@@ -62,8 +62,8 @@ Equipe 03
 
 | Tarefas | Descrição |
 |:-------:|--|
-| **Issue** | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) |
-| **PR** | [[FIX] Wrong styling on E2E banner](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) |
+| **Issue** | [Add "New message" text to notifications when "Show Message" is set to false](https://github.com/RocketChat/Rocket.Chat/issues/10364) |
+| **PR** | [[FIX] Add fallback message when show notification content is disabled](https://github.com/RocketChat/Rocket.Chat/pull/19516) |
 | **Solução** | - |
 | **Status** | WIP |
 
