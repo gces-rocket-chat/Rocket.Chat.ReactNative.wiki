@@ -56,7 +56,7 @@ Equipe 03
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [Wrong styling on E2E banner](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2629) |
-| **PR** | [[WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2631) |
+| **PR** | [[FIX] Wrong styling on E2E banner](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2631) |
 | **Solução** | - |
 | **Status** | WIP |
 
