@@ -34,7 +34,7 @@
 
 O [PR do Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) não foi mais atualizado devido ao não entendimento completo para recuperar as ultimas salas do usuário(requisito necessário para finalizar a issue), e a priorização de outras issues do server.
 
-Equipe 01
+### Equipe 01
 
 | Tarefas | Descrição |
 |:-------:|--|
@@ -43,7 +43,7 @@ Equipe 01
 | **Solução** | Refatorar componente de imagens, attachments e reply |
 | **Status** | Review |
 
-Equipe 02
+### Equipe 02
 
 | Tarefas | Descrição |
 |:-------:|--|
@@ -59,7 +59,7 @@ Equipe 02
 | **Solução** | Foi necessário confirar o FCM para testar o PR |
 | **Status** | Review |
 
-Equipe 03
+### Equipe 03
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) |
@@ -74,7 +74,7 @@ Equipe 03
 | **Solução** | - |
 | **Status** | Review |
 
-Equipe 04
+### Equipe 04
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [App does not prompt user to enter password for password protected channels #2258](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2258) |
