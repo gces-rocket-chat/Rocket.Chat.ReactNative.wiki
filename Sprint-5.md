@@ -16,6 +16,7 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 |Proposta|Autor|
 |--|--|
 | Refatorar /lib/rocketchat.js trecho utilizado referente a `rooms`  | [Lucas Midlhey](https://github.com/lucasmidlhey)|
+| Configuração do SonarCloud, aplicação de clean code focado em evitar duplicações e distribuição de responsabilidades para aplicação do princípio Single Responsibility Principle | [Daniel Maike](https://github.com/DanMke)|
 
 -------
 
