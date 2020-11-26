@@ -18,6 +18,7 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 | Refatorar /lib/rocketchat.js trecho utilizado referente a `rooms`  | [Lucas Midlhey](https://github.com/lucasmidlhey)|
 | Configuração do SonarCloud, aplicação de clean code focado em evitar duplicações e distribuição de responsabilidades para aplicação do princípio Single Responsibility Principle | [Daniel Maike](https://github.com/DanMke)|
 | Refatorar rocketchat.js na parte referente à login e permissões  | [Vitor Leal](https://github.com/vitorl-s)|
+| Refatorar o código resposável pela inicialização da criptografia E2E, melhorando a legibilidade do arquivo e removendo os comentários que se tornaram desnecessários  | [Youssef Muhamad](https://github.com/youssef-md) |
 
 -------
 
@@ -30,4 +31,4 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 | [Eduardo Lima](https://github.com/eduardolimr) | [Refactor connections](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/3) | Os métodos relacionados a lidar com a conexão do usuário também estavam sob responsabilidade pelo /lib/rocketchat.js, ferindo o conceito S do S.O.L.I.D sendo criada uma classe adicional para suprir. |
 | [Rogerio Junior](https://github.com/rogerioo)| [Refactor/good practices](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/7)| 
 | [Vitor Leal](https://github.com/vitorl-s) | [Refactor permission and login](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/1) | Os métodos relacionados a lidar com login e permissões do usuário também estavam sob responsabilidade do arquivo rocketchat.js, ferindo o conceito S do S.O.L.I.D sendo criada uma classe adicional para suprir. | 
-|[youssef-md](https://github.com/youssef-md) | [Improve encryption readability](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/6) |Aplicando o principio do S do SOLID quebrei toda a lógica da inicialização da criptografia E2E, que possuia muitos comentarios, em funções menores e autoexplicativas (aplicando o Clean Code) |
+|[Youssef Muhamad](https://github.com/youssef-md) | [Improve encryption readability](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/6) |Aplicando o principio do S do SOLID quebrei toda a lógica da inicialização da criptografia E2E, que possuia muitos comentarios, em funções menores e autoexplicativas (aplicando o Clean Code) |
