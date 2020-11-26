@@ -5,7 +5,10 @@ Sprint com equipes individuais, em que cada um deve focar em aplicar princípios
 Fizemos todas nossas alterações em nosso fork, criando um PR para cada feito dos membros da equipe sem a necessidade de uma Issue específica.
 
 Para melhor rastrearmos pontos críticos a equipe planejou utilizar o Codacy instrumentado no Rocket.Chat.ReactNative (https://app.codacy.com/manual/RocketChat/Rocket.Chat.ReactNative/dashboard?branch=develop), porém com o andamento da sprint foi percebido que muitos arquivos estavam desatualizados.
-Com isso, configuramos o nosso fork com o SonarCloud, disponibilizado em (https://sonarcloud.io/dashboard?id=gces-rocket-chat_Rocket.Chat.ReactNative). O SonarCloud é um serviço em nuvem oferecido pela SonarSource e baseado no SonarQube. O SonarQube é uma plataforma open source amplamente adotada para inspecionar continuamente a qualidade do código-fonte e detectar bugs, vulnerabilidades e "code smells" em mais de 20 linguagens de programação.
+
+Com isso, configuramos o nosso fork com o SonarCloud, disponibilizado em (https://sonarcloud.io/dashboard?id=gces-rocket-chat_Rocket.Chat.ReactNative). Esse serviço contribuiu para a equipe melhor rastrear pontos de melhorias.
+
+O SonarCloud é um serviço em nuvem oferecido pela SonarSource e baseado no SonarQube. O SonarQube é uma plataforma open source amplamente adotada para inspecionar continuamente a qualidade do código-fonte e detectar bugs, vulnerabilidades e "code smells" em mais de 20 linguagens de programação.
 O SonarCloud lê métricas do código fonte da aplicação enviadas para o serviço para montar um painel para expor as métricas daquele código e através de um mínimo aceitável (Quality Gates) ele te diz onde estão possíveis bugs, "code smells" e outras variáveis.
 
 ### Tarefas da Sprint
