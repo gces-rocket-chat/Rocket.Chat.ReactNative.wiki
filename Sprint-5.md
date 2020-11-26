@@ -17,6 +17,7 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 |--|--|
 | Refatorar /lib/rocketchat.js trecho utilizado referente a `rooms`  | [Lucas Midlhey](https://github.com/lucasmidlhey)|
 | Configuração do SonarCloud, aplicação de clean code focado em evitar duplicações e distribuição de responsabilidades para aplicação do princípio Single Responsibility Principle | [Daniel Maike](https://github.com/DanMke)|
+| Refatorar rocketchat.js na parte referente à login e permissões  | [Vitor Leal](https://github.com/vitorl-s)|
 
 -------
 
@@ -27,4 +28,5 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 | [Lucas Midlhey](https://github.com/lucasmidlhey) | [Refact lib](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/2) | Os metodos subscribeRooms e unsubscribeRooms em /lib/rocketchat nao atendiam o primeiro principio do S.O.L.I.D, sendo assim necessário criar um novo arquivo para esta classe atender apenas uma unica responsabilidade. |
 | [Daniel Maike](https://github.com/DanMke) | [Refactor - Clean Code and S.O.L.I.D](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/4) | . |
 | [Eduardo Lima](https://github.com/eduardolimr) | [Refactor connections](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/3) | Os métodos relacionados a lidar com a conexão do usuário também estavam sob responsabilidade pelo /lib/rocketchat.js, ferindo o conceito S do S.O.L.I.D sendo criada uma classe adicional para suprir. |
-| [Rogerio Junior](https://github.com/rogerioo)| [Refactor/good practices](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2678)| | 
+| [Rogerio Junior](https://github.com/rogerioo)| [Refactor/good practices](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2678)| 
+| [Vitor Leal](https://github.com/vitorl-s) | [Refactor permission and login](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/1) | Os métodos relacionados a lidar com login e permissões do usuário também estavam sob responsabilidade do arquivo rocketchat.js, ferindo o conceito S do S.O.L.I.D sendo criada uma classe adicional para suprir. | 
