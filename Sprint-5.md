@@ -25,3 +25,4 @@ O SonarCloud lê métricas do código fonte da aplicação enviadas para o servi
 | Autor | PR | Resultados |
 |:-------:|--|--|
 | [Lucas Midlhey](https://github.com/lucasmidlhey) | [Refact lib](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/2) | Os metodos subscribeRooms e unsubscribeRooms em /lib/rocketchat nao atendiam o primeiro principio do S.O.L.I.D, sendo assim necessário criar um novo arquivo para esta classe atender apenas uma unica responsabilidade. |
+| [Daniel Maike](https://github.com/DanMke) | [Refactor - Clean Code and S.O.L.I.D](https://github.com/gces-rocket-chat/Rocket.Chat.ReactNative/pull/4) | . |
