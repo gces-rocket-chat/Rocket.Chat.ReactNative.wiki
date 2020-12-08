@@ -10,3 +10,4 @@ No final desta sprint alguns PR passados foram revisados e necessitam de refator
 - [[IMPROVEMENT] Respect delete-own-message permission](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2551);
 - [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587)
 
+O PR do Quick Actions não foi mais atualizado devido ao não entendimento completo para recuperar as ultimas salas do usuário(requisito necessário para finalizar a issue), e a priorização de outras issues do server.
