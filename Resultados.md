@@ -1,10 +1,10 @@
 | Integrante | Commits | PR's |
 |------------|---------|------|
-| Daniel Maike | 16 |  |
-| Eduardo Limas | 12 |  |
-| Fernando Aguilar | 8 |  |
-| Lucas Midlhey | 11 |  |
-| Rodrigo Dadamos | 3 |  |
-| Rogério Júnior | 10 |  |
-| Youssef Muhamad | 12 |  |
-| Vitor Leal | 16 |  |
+| Daniel Maike | 16 | 4 |
+| Eduardo Limas | 12 | 5 |
+| Fernando Aguilar | 8 | 4 |
+| Lucas Midlhey | 11 | 5 |
+| Rodrigo Dadamos | 3 | 3 |
+| Rogério Júnior | 10 | 3 |
+| Youssef Muhamad | 12 | 6 |
+| Vitor Leal | 16 | 4 |
