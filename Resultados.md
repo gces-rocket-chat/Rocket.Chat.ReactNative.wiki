@@ -1,12 +1,10 @@
 | Integrante | Commits | PR's |
 |------------|---------|------|
-Eduardo Limas
-Fernando Aguilar
-
-Rodrigo Dadamos
-Daniel Maike
-Rogério Júnior
-Youssef Muhamad
-
-Lucas Midlhey
-Vitor Leal
+| Daniel Maike |  |  |
+| Eduardo Limas |  |  |
+| Fernando Aguilar |  |  |
+| Lucas Midlhey |  |  |
+| Rodrigo Dadamos |  |  |
+| Rogério Júnior |  |  |
+| Youssef Muhamad |  |  |
+| Vitor Leal |  |  |
