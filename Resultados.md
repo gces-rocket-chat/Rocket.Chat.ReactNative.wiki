@@ -1,4 +1,4 @@
-| Integrante | Commits | PR's |
+| Integrante | Commits | PR's Abertos |
 |------------|---------|------|
 | Daniel Maike | 16 | 4 |
 | Eduardo Limas | 12 | 5 |
