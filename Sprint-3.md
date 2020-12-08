@@ -1,28 +1,11 @@
-# Planejamento Sprint 3
-
-## Equipes:
-**Equipe 01:**
-- Fernando Aguilar
-- Vitor Leal
-- Rodrigo Dadamos
-
-**Equipe 02:**
-- Daniel Maike
-- Youssef Muhamad
-- Rogério Júnior
-
-**Equipe 03:**
-- Eduardo Limas
-- Lucas Midlhey
+|Equipes|Integrantes|Issue| PR | Solução | Status
+|--|--|--|--|--|--|
+| 01 | Fernando Aguilar, Vitor Leal, Rodrigo Dadamos | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) | [WIP] - Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) | Solução Aqui | WIP |
+| 02 | Daniel Maike, Rogério Júnior, Youssef Muhamad  | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) | [WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) | Solução Aqui | WIP |
+| 03 | Eduardo Limas, Lucas Midlhey | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) | [NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) | Solução Aqui | Needs Changes |
 
 
-### Tarefas da Sprint
 
-|Tarefas|Equipe|
-|--|--|
-| [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) | Equipe 01|
-| [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) | Equipe 02|
-| [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) | Equipe 03|
 
 -------
 
@@ -38,7 +21,7 @@ No final desta sprint alguns PR passados foram revisados e necessitam de refator
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) |
-| **PR** | [[WIP] - Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) |
+| **PR** | [ |
 | **Solução** | - |
 | **Status** | Precisa de refatorações devido a review |
 
@@ -47,7 +30,7 @@ No final desta sprint alguns PR passados foram revisados e necessitam de refator
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) |
-| **PR** | [[WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) |
+| **PR** | [ |
 | **Solução** | - |
 | **Status** | WIP |
 
@@ -56,6 +39,6 @@ No final desta sprint alguns PR passados foram revisados e necessitam de refator
 | Tarefas | Descrição |
 |:-------:|--|
 | **Issue** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) |
-| **PR** | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) |
+| **PR** | [ |
 | **Solução** | - |
 | **Status** | Precisa de refatorações devido a review |
