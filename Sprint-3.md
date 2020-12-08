@@ -1,6 +1,6 @@
 |Equipes|Integrantes|Issue| PR | Solução | Status
 |--|--|--|--|--|--|
-| 01 | Fernando Aguilar, Vitor Leal, Rodrigo Dadamos | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) | [[WIP] - Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) | Solução Aqui | Needs Changes |
+| 01 | Fernando Aguilar, Vitor Leal, Rodrigo Dadamos | [[FIX] Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/704) | [[WIP] - Replies don't render images](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2564) | Continuação da criação dos componentes de reply e reply preview iniciados na sprint anterior | Needs Changes |
 | 02 | Daniel Maike, Rogério Júnior, Youssef Muhamad  | [[NEW] Quick actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/1705) | [[WIP] Quick Actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2552) | Solução Aqui | WIP |
 | 03 | Eduardo Limas, Lucas Midlhey | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/2121) | [[NEW] Start app on Startup (Android)](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/2587) | Foi adicionado um serviço atrelado ao sistema Android para abrir o app ao inicializar o RocketChat | Needs Changes |
 
