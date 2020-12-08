@@ -1,6 +1,4 @@
 
-![Equipe](https://i.imgur.com/RAL7K0R.png)
-
 | Integrante | Matrícula | Github |
 |------------|---------|------|
 | Daniel Maike | 16/0117003 | [DanMke](https://github.com/DanMke) |
@@ -15,3 +13,5 @@
 | Mentor | Github |
 |------------|---------|
 | Djorkaeff Alexandre | [djorkaeffalexandre](https://github.com/djorkaeffalexandre) |
+
+![Equipe](https://i.imgur.com/RAL7K0R.png)
