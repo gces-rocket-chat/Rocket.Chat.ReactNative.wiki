@@ -11,15 +11,6 @@ Com isso, configuramos o nosso fork com o SonarCloud, disponibilizado em (https:
 O SonarCloud é um serviço em nuvem oferecido pela SonarSource e baseado no SonarQube. O SonarQube é uma plataforma open source amplamente adotada para inspecionar continuamente a qualidade do código-fonte e detectar bugs, vulnerabilidades e "code smells" em mais de 20 linguagens de programação.
 O SonarCloud lê métricas do código fonte da aplicação enviadas para o serviço para montar um painel para expor as métricas daquele código e através de um mínimo aceitável (Quality Gates) ele te diz onde estão possíveis bugs, "code smells" e outras variáveis.
 
-### Tarefas da Sprint
-
-|Proposta|Autor|
-|--|--|
-| Refatorar /lib/rocketchat.js trecho utilizado referente a `rooms`  | [Lucas Midlhey](https://github.com/lucasmidlhey)|
-| Configuração do SonarCloud, aplicação de clean code focado em evitar duplicações e distribuição de responsabilidades para aplicação do princípio Single Responsibility Principle | [Daniel Maike](https://github.com/DanMke)|
-| Refatorar rocketchat.js na parte referente à login e permissões  | [Vitor Leal](https://github.com/vitorl-s)|
-| Refatorar o código resposável pela inicialização da criptografia E2E, melhorando a legibilidade do arquivo e removendo os comentários que se tornaram desnecessários  | [Youssef Muhamad](https://github.com/youssef-md) |
-
 -------
 
 # Resultados da Sprint 05
